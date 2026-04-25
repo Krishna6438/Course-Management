@@ -1,0 +1,15 @@
+/* Dashboard styles */
+:host {
+  display: block;
+  height: 100%;
+}
+
+.grid {
+  display: grid;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,47 @@
+<div class="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 py-8 px-4">
+  <div class="max-w-7xl mx-auto">
+    <!-- Header -->
+    <div class="mb-8 text-center">
+      <h1 class="text-4xl font-bold text-gray-800 mb-2">🎓 Course Management Dashboard</h1>
+      <p class="text-gray-600 text-lg">Manage your courses efficiently</p>
+    </div>
+
+    <!-- Error Message -->
+    @if (error) {
+      <div class="mb-6 p-4 bg-red-100 border border-red-400 text-red-700 rounded-lg flex items-center">
+        <span class="mr-2">⚠️</span>
+        <span>{{ error }}</span>
+        <button
+          (click)="error = ''"
+          class="ml-auto text-red-700 hover:text-red-900 font-bold"
+        >
+          ✕
+        </button>
+      </div>
+    }
+
+    <!-- Main Content Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Left Side: Course Catalog (2/3 width) -->
+      <div class="lg:col-span-2">
+        <app-course-list
+          [courses]="courses"
+          [isLoading]="isLoading"
+          (deleteCourse)="onDeleteCourse($event)"
+        ></app-course-list>
+      </div>
+
+      <!-- Right Side: Add Course Form (1/3 width) -->
+      <div>
+        <app-add-course
+          (courseAdded)="onCourseAdded($event)"
+        ></app-add-course>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="mt-8 text-center text-gray-600 text-sm">
+      <p>© 2024 Course Management System. Built with Angular 17 & .NET Core</p>
+    </div>
+  </div>
+</div>

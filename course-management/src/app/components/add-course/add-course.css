@@ -1,0 +1,9 @@
+/* Form styles */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input:disabled {
+  background-color: #f3f4f6;
+}

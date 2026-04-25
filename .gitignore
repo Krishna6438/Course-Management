@@ -1,0 +1,92 @@
+# ===================
+# FRONTEND (Angular)
+# ===================
+
+course-management/node_modules/
+course-management/dist/
+course-management/.angular/
+course-management/.env
+course-management/.env.local
+course-management/.env.*.local
+course-management/*.log
+course-management/*.log
+course-management/npm-debug.log*
+course-management/yarn-debug.log*
+course-management/yarn-error.log*
+course-management/.DS_Store
+course-management/Thumbs.db
+course-management/*.swp
+course-management/*.swo
+course-management/*~
+
+# ===================
+# BACKEND (.NET)
+# ===================
+
+CourseManagementAPI/**/bin/
+CourseManagementAPI/**/obj/
+CourseManagementAPI/**/.vs/
+CourseManagementAPI/**/.vscode/
+CourseManagementAPI/**/*.user
+CourseManagementAPI/**/*.suo
+CourseManagementAPI/**/*.sln.docstates
+CourseManagementAPI/**/appsettings.local.json
+CourseManagementAPI/**/appsettings.*.json
+CourseManagementAPI/**/.env
+CourseManagementAPI/**/.env.local
+
+# ===================
+# IDE & EDITOR
+# ===================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# ===================
+# OS
+# ===================
+
+.DS_Store
+Thumbs.db
+.Thumbs.db
+.AppleDouble
+.LSOverride
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===================
+# IDE Specific
+# ===================
+
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# ===================
+# Logs
+# ===================
+
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log
+
+# ===================
+# Dependencies
+# ===================
+
+node_modules/
+*.egg-info/
+dist/
+build/

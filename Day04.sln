@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CourseManagementAPI", "CourseManagementAPI", "{AC9A641D-85F0-8721-42B8-004CEA8046A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CourseManagementAPI", "CourseManagementAPI\CourseManagementAPI\CourseManagementAPI.csproj", "{3620A4B9-E87D-704A-CFE6-87F4C30F356E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3620A4B9-E87D-704A-CFE6-87F4C30F356E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3620A4B9-E87D-704A-CFE6-87F4C30F356E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3620A4B9-E87D-704A-CFE6-87F4C30F356E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3620A4B9-E87D-704A-CFE6-87F4C30F356E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3620A4B9-E87D-704A-CFE6-87F4C30F356E} = {AC9A641D-85F0-8721-42B8-004CEA8046A5}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B00A4C0B-2032-49DB-9A95-1C8FAC34D358}
+	EndGlobalSection
+EndGlobal
